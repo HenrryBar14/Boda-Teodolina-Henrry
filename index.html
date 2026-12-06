@@ -79,12 +79,12 @@
         <!-- Capa oscura para asegurar legibilidad del texto -->
         <div class="absolute inset-0 hero-overlay"></div>
         <!-- Texto superior -->
-        <div class="relative z-20 mt-9 animate-fade-in">
+        <div class="relative z-20 -mt-4 animate-fade-in">
             <p class="uppercase italic tracking-[0.3em] text-xs sm:text-base text-white/90 font-extrabold">¡Nos Casamos!</p>
         </div>
 
         <!-- Nombres de los novios y fecha -->
-        <div class="relative z-10 w-full max-w-4xl mx-auto my-auto px-4 sm:px-20 animate-fade-in">
+        <div class="relative z-10 w-full max-w-4xl mx-auto m-2 mb-auto px-4 sm:px-20 animate-fade-in">
   <h1 class="font-serif italic text-3xl sm:text-6xl md:text-8xl text-white font-normal tracking-wide drop-shadow-md flex items-center justify-between w-full">
     <span>Teodolina</span>
     <span class="italic font-light text-gold mx-2 sm:mx-4">&amp;</span>
@@ -149,58 +149,37 @@
                 <h2 class="font-serif text-3xl sm:text-4xl text-charcoal">Ubicación del Evento</h2>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="grid grid-cols-1 max-w-md mx-auto">
                 <!-- Tarjeta Ceremonia -->
                 <div class="bg-white rounded-2xl p-8 shadow-sm border border-sand text-center flex flex-col justify-between">
                     <div>
                         <div class="w-14 h-14 bg-cream rounded-full flex items-center justify-center mx-auto mb-5 text-gold text-xl">
                             <i class="fa-solid fa-church"></i>
                         </div>
-                        <h3 class="font-serif text-2xl text-charcoal mb-2">Ceremonia Religiosa</h3>
-                        <p class="text-gold font-medium text-sm mb-4">17:00 HS</p>
-                        <p class="font-medium text-charcoal text-sm mb-1">Parroquia San José</p>
+                            <div class="w-14 h-14 bg-cream rounded-full flex items-center justify-center mx-auto mb-5 text-gold text-xl">
+                            <i class="fa-solid fa-champagne-glasses"></i>
+                        </div>
+                        </div>
+                        <h3 class="font-serif text-2xl text-charcoal mb-2">Ceremonia y Recepción  </h3>
+                        <p class="text-gold font-medium text-sm mb-4">18:00 HS</p>
+                        <p class="font-medium text-charcoal text-sm mb-1">Quinta La Casita de Elias </p>
                         <p class="text-taupe text-xs leading-relaxed mb-6">
-                            Av. Principal 1234, Centro Histórico
+                            Av. Principal Sta Librada e/Av. Eduardo Vasconcellos
                         </p>
                     </div>
                     <div class="flex flex-col sm:flex-row gap-3 justify-center">
                         <!-- Reemplaza el href con el enlace real de Google Maps -->
-                        <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" 
+                        <a href="https://maps.app.goo.gl/nsdpeTxKKiU7kLxb9" target="_blank" rel="noopener noreferrer" 
                            class="flex-1 bg-charcoal hover:bg-gold text-white text-xs uppercase tracking-wider py-3 px-4 rounded-xl transition-colors flex items-center justify-center gap-2">
                             <i class="fa-solid fa-location-dot"></i> Google Maps
                         </a>
                         <!-- Reemplaza el href con el enlace real de Waze -->
-                        <a href="https://waze.com" target="_blank" rel="noopener noreferrer" 
+                        <a href="https://www.waze.com/live-map/directions/py/central/nemby/quinta-la-casita-de-elias?to=place.ChIJ_RYTVACtXZQRPV7ayvLA794&from=ll.-25.3839149%2C-57.53963954&utm_medium=lm_share_directions&utm_campaign=live_map&utm_source=waze_website" target="_blank" rel="noopener noreferrer" 
                            class="flex-1 bg-cream hover:bg-sand text-charcoal border border-sand text-xs uppercase tracking-wider py-3 px-4 rounded-xl transition-colors flex items-center justify-center gap-2">
                             <i class="fa-brands fa-waze"></i> Waze
                         </a>
                     </div>
-                </div>
-
-                <!-- Tarjeta Recepción / Fiesta -->
-                <div class="bg-white rounded-2xl p-8 shadow-sm border border-sand text-center flex flex-col justify-between">
-                    <div>
-                        <div class="w-14 h-14 bg-cream rounded-full flex items-center justify-center mx-auto mb-5 text-gold text-xl">
-                            <i class="fa-solid fa-champagne-glasses"></i>
-                        </div>
-                        <h3 class="font-serif text-2xl text-charcoal mb-2">Recepción &amp; Fiesta</h3>
-                        <p class="text-gold font-medium text-sm mb-4">19:00 HS</p>
-                        <p class="font-medium text-charcoal text-sm mb-1">Estancia Los Olivos</p>
-                        <p class="text-taupe text-xs leading-relaxed mb-6">
-                            Ruta Panamericana Km 14.5, Salón Jardín
-                        </p>
-                    </div>
-                    <div class="flex flex-col sm:flex-row gap-3 justify-center">
-                        <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" 
-                           class="flex-1 bg-charcoal hover:bg-gold text-white text-xs uppercase tracking-wider py-3 px-4 rounded-xl transition-colors flex items-center justify-center gap-2">
-                            <i class="fa-solid fa-location-dot"></i> Google Maps
-                        </a>
-                        <a href="https://waze.com" target="_blank" rel="noopener noreferrer" 
-                           class="flex-1 bg-cream hover:bg-sand text-charcoal border border-sand text-xs uppercase tracking-wider py-3 px-4 rounded-xl transition-colors flex items-center justify-center gap-2">
-                            <i class="fa-brands fa-waze"></i> Waze
-                        </a>
-                    </div>
-                </div>
+               
             </div>
         </div>
     </section>
